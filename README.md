@@ -36,8 +36,11 @@ cd issue-tracker
 npm install
 npm start
 
-## Access Page at https://malhar-mb24.github.io/WebDev_lab_26/
+
 ```
 
 The issue tracker currently contains placeholder API URL `API_URL` in `issue-tracker/src/App.js`. Replace it with a valid JSON API endpoint to load existing issues dynamically.
 
+
+## Access Page 
+https://malhar-mb24.github.io/WebDev_lab_26/
